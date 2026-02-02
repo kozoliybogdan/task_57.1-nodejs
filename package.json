@@ -1,0 +1,11 @@
+{
+  "name": "task-57-1-http-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DZ 57.1 – Basic HTTP server using pure Node.js (http, url, querystring)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "license": "ISC"
+}
